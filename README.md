@@ -1,32 +1,30 @@
 # Order Management System
 
-A JavaScript-based order management application that handles product inventory, customer orders, pricing, and order processing logic. Built with vanilla JavaScript to model a realistic business workflow.
+A JavaScript script that models inventory and order processing. It checks stock before filling an order, applies each product's discount, updates stock levels, and prints inventory reports. It runs in the console and has no web interface.
 
-## Features
+## What It Does
 
-- Create and manage customer orders
-- Track product inventory and availability
-- Apply discounts to order totals
-- Process orders and update stock levels
-- Display order summaries with itemized pricing
+- Keeps an inventory of products (SKU, price, stock, discount rate)
+- Looks up products by SKU
+- Processes orders: rejects an order if a SKU does not exist or stock is short (and reports by how many units), otherwise applies discounts, deducts stock, and totals the order
+- Reports remaining stock, total inventory value, low-stock items (50 units or fewer), a price list, and inventory sorted by stock
 
-## Technologies Used
+## Skills Used
 
-- HTML5
-- JavaScript (ES6+)
-- CSS3
+- **JavaScript (ES6+)** - functions, objects, template literals
+- **Array methods** - `find`, `filter`, `map`, `reduce`, `sort`, `forEach`
+- **Business logic** - stock validation, discount pricing, inventory valuation
+- **Node.js** - running JavaScript outside the browser
 
 ## How to Run
 
-1. Clone the repository:
 ```bash
 git clone https://github.com/Asce260901/order-management-system.git
+cd order-management-system
+node cc_3b.js
 ```
-2. Open `index.html` in your browser — no build step required.
 
-## What I Learned
-
-This project gave me hands-on experience modeling real-world business logic in JavaScript. I practiced working with arrays and objects to represent products and orders, writing functions to process data, and handling discount logic. It helped me understand how backend-like operations can be simulated on the frontend.
+You can also open `index.html` in a browser and view the output in the developer console (F12).
 
 ## Author
 
